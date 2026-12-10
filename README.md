@@ -6,15 +6,13 @@
 
 Hebrew dates, festivals and daily prayer times in a native Mac calendar.
 
-**Public preview — 0.8.4-preview.2.** A feature-freeze prerelease for testing, not a finished release or an App Store-approved build. [Download the Apple-silicon DMG](https://github.com/WEBServices-ORG/yomvezman/releases/download/v0.8.4-preview.2/YomVezman-0.8.4-14-arm64.dmg) · [Website](https://webservices-org.github.io/YomVezman/) · [Download and release notes](https://github.com/WEBServices-ORG/yomvezman/releases/tag/v0.8.4-preview.2).
+**YomVezman 0.8.4 (build 14).** [Download the Apple-silicon DMG](https://github.com/WEBServices-ORG/yomvezman/releases/download/v0.8.4-preview.2/YomVezman-0.8.4-14-arm64.dmg) · [Website](https://webservices-org.github.io/YomVezman/) · [Download and release notes](https://github.com/WEBServices-ORG/yomvezman/releases/tag/v0.8.4-preview.2).
 
-The DMG contains app version **0.8.4 (14)**. The preview label identifies this distribution; it does not change the signed app version.
-
-## App preview
+## Screenshot
 
 ![YomVezman full-screen calendar with Hebrew dates and Jerusalem prayer times](https://webservices-org.github.io/YomVezman/assets/yomvezman-0.6.1-calendar-720p.jpg)
 
-YomVezman 0.6.1 · Jerusalem sample calendar. 720p preview (1280 × 720).
+YomVezman 0.6.1 · Jerusalem sample calendar. 720p (1280 × 720).
 
 ## Requirements
 
@@ -29,7 +27,7 @@ YomVezman 0.6.1 · Jerusalem sample calendar. 720p preview (1280 × 720).
 3. Eject the disk image and open YomVezman from Applications.
 4. Choose a city and timezone. Check the Israel/diaspora schedule, candle-lighting offset and Havdalah method for your practice.
 
-This preview is Developer ID signed and notarized by Apple. Notarization is a security check; it is not App Store review or certification of calendar calculations. If macOS reports a damaged app, an unidentified developer or a failed security check, stop and contact support. Do not disable Gatekeeper or remove quarantine attributes to force the app open.
+This build is Developer ID signed and notarized by Apple. Notarization is a security check; it is not App Store review or certification of calendar calculations. If macOS reports a damaged app, an unidentified developer or a failed security check, stop and contact support. Do not disable Gatekeeper or remove quarantine attributes to force the app open.
 
 ## Use
 
@@ -63,7 +61,7 @@ For app support or privacy questions, email [beacons_mobile_9k@icloud.com](mailt
 
 ## Repository scope
 
-YomVezman is free to download as a public preview. The app source code is private. No affiliation with another calendar application or religious certification is claimed.
+YomVezman is free to download. The app source code is private. No affiliation with another calendar application or religious certification is claimed.
 
 ## Testing status and limitations
 
@@ -73,7 +71,7 @@ Introduced in 0.7.0: View > Date converter compares exact dates across years; Vi
 
 Introduced in 0.6.1: About YomVezman is available from the application and date-status menus. It shows the running version/build, app icon, credits, bundled Sparkle license, privacy and support links. English/Hebrew layouts and keyboard dismissal passed native checks; status-item-only invocation and broader recovery checks remain open.
 
-Acceptance checks still open: full Dock-free window lifecycle and recovery; first-use location permission grant/denial and arbitrary map-point input; wider VoiceOver acceptance; native same-process network failure/recovery; native reset error presentation. These are unverified paths, not claims of confirmed defects. Keep Dock mode enabled if you need the most thoroughly exercised launch path. These remain required before 0.9.0 RC; publishing a preview does not close them. App Store validation is planned for 1.0.0. The reader fix passed isolated development-app checks; final production-identity regression and uninterrupted spoken reader output remain open. The 0.8.4 isolated direct package passed date-announcement, license-rendering and retained-preference checks. Earlier hosted desktop/narrow rendering passed; full website zoom/keyboard checks remain open.
+Acceptance checks still open: full Dock-free window lifecycle and recovery; first-use location permission grant/denial and arbitrary map-point input; wider VoiceOver acceptance; native same-process network failure/recovery; native reset error presentation. These are unverified paths, not claims of confirmed defects. Keep Dock mode enabled if you need the most thoroughly exercised launch path. These checks remain open before the release candidate. App Store validation is planned for 1.0.0. The reader fix passed isolated development-app checks; final production-identity regression and uninterrupted spoken reader output remain open. The 0.8.4 isolated direct package passed date-announcement, license-rendering and retained-preference checks. Earlier hosted desktop/narrow rendering passed; full website zoom/keyboard checks remain open.
 
 SHA-256 (`YomVezman-0.8.4-14-arm64.dmg`):
 
