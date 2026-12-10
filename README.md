@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="assets/app-icon-256.png" alt="YomVezman app logo" width="160" height="160">
+  <img src="https://webservices-org.github.io/YomVezman/assets/app-icon-256.png" alt="YomVezman app logo" width="160" height="160">
 </p>
 
 # YomVezman
 
 Hebrew dates, festivals and daily prayer times in a native Mac calendar.
 
-**Public preview — 0.8.4-preview.2.** A feature-freeze prerelease for testing, not a finished release or an App Store-approved build. [Website](https://webservices-org.github.io/yomvezman/) · [Download and release notes](https://github.com/WEBServices-ORG/yomvezman/releases/tag/v0.8.4-preview.2).
+**Public preview — 0.8.4-preview.2.** A feature-freeze prerelease for testing, not a finished release or an App Store-approved build. [Website](https://webservices-org.github.io/YomVezman/) · [Download and release notes](https://github.com/WEBServices-ORG/yomvezman/releases/tag/v0.8.4-preview.2).
 
 The DMG contains app version **0.8.4 (14)**. The preview label identifies this distribution; it does not change the signed app version.
 
 ## App preview
 
-![YomVezman full-screen calendar with Hebrew dates and Jerusalem prayer times](assets/yomvezman-0.6.1-calendar-720p.jpg)
+![YomVezman full-screen calendar with Hebrew dates and Jerusalem prayer times](https://webservices-org.github.io/YomVezman/assets/yomvezman-0.6.1-calendar-720p.jpg)
 
 YomVezman 0.6.1 · Jerusalem sample calendar. 720p preview (1280 × 720).
 
@@ -59,11 +59,11 @@ If you find YomVezman useful, you can [support its development via PayPal](https
 
 ## Support and privacy
 
-For app support or privacy questions, email [beacons_mobile_9k@icloud.com](mailto:beacons_mobile_9k@icloud.com). Read the [privacy notice](https://webservices-org.github.io/yomvezman/privacy.html). Do not post private locations, credentials or other sensitive information in public issue reports. Useful reports include the app version, macOS version, the steps taken and what happened.
+For app support or privacy questions, email [beacons_mobile_9k@icloud.com](mailto:beacons_mobile_9k@icloud.com). Read the [privacy notice](https://webservices-org.github.io/YomVezman/privacy.html). Do not post private locations, credentials or other sensitive information in public issue reports. Useful reports include the app version, macOS version, the steps taken and what happened.
 
 ## Repository scope
 
-This repository distributes the Mac app and its website. The application's source repository is private. No affiliation with another calendar application or religious certification is claimed.
+YomVezman is free to download as a public preview. The app source code is private. No affiliation with another calendar application or religious certification is claimed.
 
 ## Testing status and limitations
 
